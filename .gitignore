@@ -4,6 +4,7 @@
 .env
 .vscode/
 assets/
+AGENTS.md
 decisions/
 dist/
 node_modules/
